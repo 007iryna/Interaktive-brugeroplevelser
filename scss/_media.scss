@@ -1,0 +1,26 @@
+@media (max-width: 768px) {
+   .hero-text {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    text-align: center;
+
+    h1 {
+      font-size: 30px;
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+  }
+
+  .card {
+    padding: 24px 18px;
+    border-radius: 18px;
+  }
+
+  .btn-choice {
+    font-size: 0.95rem;
+  }
+}

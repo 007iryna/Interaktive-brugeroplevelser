@@ -1,0 +1,65 @@
+
+.btn-primary {
+  @include btn($color-primary);
+}
+
+
+.btn-choice {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: $space-sm;
+  border-radius: 30px;
+  border: solid gray 1px;
+  background: $color-white;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.15s ease;
+
+  &:hover {
+    border: solid gray 3px;
+    background-color: $color-accent;
+    transform: translateY(-1px);
+  }
+}
+
+
+.reaction-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  @include flex(center, center);
+  z-index: 99999;
+}
+
+.reaction-box {
+  width: 90%;
+  max-width: 520px;
+  background: $color-white;
+  border-radius: 24px;
+  padding: 24px 22px $space-lg;
+  text-align: center;
+  box-shadow: $shadow-overlay;
+
+  img {
+    width: 100%;
+    max-width: 200px;
+    margin-bottom: 16px;
+  }
+
+  p {
+    margin-bottom: 30px;
+  }
+
+  .btn-primary {
+    width: 50%;
+    margin: 50px auto 0;
+    display: block;
+     
+    &:hover {
+    background-color: $color-primary-dark;
+    transform: translateY(-1px);
+  }
+  }
+}

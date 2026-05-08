@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $font-main;
+  background: url("../img/bg1.png") no-repeat center center;
+  background-size: cover;
+  color: $color-text;
+
+  background-attachment: fixed;
+  height: 100vh;
+  overflow: hidden;
+  
+}
+
+main {
+  min-height: 100vh;
+  
+}

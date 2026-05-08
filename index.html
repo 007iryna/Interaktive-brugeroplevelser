@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital sikkerhed</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <img src="img/bg1.png" alt="" class="hero-img">
+
+      <div class="hero-text">
+        <h1>Sikker digital adfærd for studerende</h1>
+      
+        <p>Styrk dine digitale vaner gennem realistiske interaktive scenarier</p>
+        
+        <a class="btn-primary" id="startBtn">Start  scenarie</a>
+      </div>
+    </section>
+
+    <!-- Forløb -->
+    <section id="gameContent" class="game-content hidden">
+
+      <!-- Situatiuon 1 -->
+      <section class="view" data-situation="1">
+        <div class="card">
+          <img src="img/mail.png" alt="" class="situation-img">
+
+          <h2>Situation 1 – Phishing mail</h2>
+          <p>Du modtager en mail fra “IT‑support”, der beder dig om at klikke på et link og logge ind.</p>
+           
+          <a class="btn-choice" data-correct="false">
+             Slet mailen uden at undersøge den nærmere.</a>
+
+          <a class="btn-choice" data-correct="true">
+            Tjek afsender, hold musen over linket og kontakt IT via en kendt kanal.</a>
+
+          <a class="btn-choice" data-correct="false">
+            Klik på linket og log ind for en sikkerheds skyld.</a>
+        </div>
+      </section>
+
+      <!-- Situation 2 -->
+      <section class="view" data-situation="2">
+        <div class="card">
+          <img src="img/password.png" alt="" class="situation-img">
+
+          <h2>Situation 2 – Password</h2>
+          <p>Du registrerer en ny adgangskode for at logge ind på din akademikonto.</p> 
+          <p>Hvilket adgangskoden er mest sikkert?</p>
+
+          <a class="btn-choice" data-correct="false">sommer2024</a>
+          <a class="btn-choice" data-correct="false">12345678</a>
+          <a class="btn-choice" data-correct="true">Kaffe!Træ#92$LangSætning</a>
+        </div>
+      </section>
+
+      <!-- Situation 3 -->
+      <section class="view" data-situation="3">
+        <div class="card">
+          <img src="img/some.png" alt="" class="situation-img">
+
+          <h2>Situation 3 – Sociale medier</h2>
+          <p>En ven tagger dig i et opslag, hvor dit studiekort og CPR‑nummer er synligt.</p>
+          
+           
+          <a class="btn-choice" data-correct="false">
+             Del opslaget videre – det er jo ikke dit problem.</a>
+          <a class="btn-choice" data-correct="true">
+            Bed vennen fjerne opslaget og rapportér det, hvis nødvendigt.</a>
+          <a class="btn-choice" data-correct="false">
+            Ignorér det – det er jo kun venner, der ser det.</a>
+          
+        </div>
+      </section>
+
+      <!-- Konklusion -->
+      <section class="view" data-situation="4">
+        <div class="card">
+          <img src="img/secur.png" alt="" class="end-img">
+
+          <h2>Forløbet er gennemført</h2>
+          <p>Du har gennemført forløbet om digital sikkerhed.</p>
+
+          <ul>
+            <li>Genkend phishing‑mails</li>
+            <li>Brug stærke passwords</li>
+            <li>Del ansvarligt på sociale medier</li>
+          </ul>
+
+          <a class="btn-primary" id="restartBtn">Start igen</a>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- Reaktion (bruges til alle situationer) -->
+    <div id="reactionOverlay" class="reaction-overlay hidden">
+      <div class="reaction-box">
+        <img id="reactionImage" src="" alt="reaction-image">
+        <p id="reactionText"></p>
+        <a id="reactionBtn" class="btn-primary">OK</a>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

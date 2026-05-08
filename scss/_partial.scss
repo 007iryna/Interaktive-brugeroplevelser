@@ -1,0 +1,60 @@
+
+/*Variabler*/
+
+$color-primary: #018638;
+$color-primary-dark: #045e2a;
+$color-accent: #d1f7d3;
+
+$color-bg: #f8f6f8;
+$color-text: #111;
+$color-white: #ffffff;
+
+$space-sm: 10px;
+$space-md: 20px;
+$space-lg: 40px;
+
+$font-main: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+$shadow-card: 0 18px 45px rgba(0, 0, 0, 0.18);
+$shadow-overlay: 0 18px 45px rgba(0, 0, 0, 0.35);
+
+
+
+/*Miksins*/
+@mixin flex($justify: center, $align: center) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+
+@mixin btn($bg: $color-primary, $color: $color-white) {
+  padding: 14px 36px;
+  border-radius: 50px;
+  border: 1px solid $color-white;
+  background: $bg;
+  color: $color;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+
+  &:hover {
+    background: $color-primary-dark;
+    transform: scale(1.05);
+  
+  }
+}
+
+
+@mixin card-box($radius: 24px, $padding: 32px) {
+  background: $color-bg;
+  border-radius: $radius;
+  padding: $padding;
+  box-shadow: $shadow-card;
+}
+
+
+.hidden {
+  display: none!important;
+}
